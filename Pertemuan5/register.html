@@ -1,0 +1,154 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Register</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <div class="header-container">
+          <div class="brand-container">
+            <div class="brand-logo">
+              <a href="index.html" aria-label="Back to home">
+                <img src="logo.png" alt="Logo" />
+              </a>
+            </div>
+            <div class="brand-nav">
+              <ul>
+                <li><a href="#">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav">
+        <div class="nav-container">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Academic</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="#hubungi-kami">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container register-container">
+        <div class="register-card-wrap">
+          <div class="card">
+            <div class="card-header">
+              <h3>Sign Up</h3>
+            </div>
+            <div class="card-body">
+              <form class="form-container" action="#" method="post">
+                <div class="input-container">
+                  <label for="reg-name">Name</label>
+                  <input
+                    id="reg-name"
+                    name="name"
+                    type="text"
+                    placeholder="Input Your Name"
+                  />
+                </div>
+                <div class="input-container">
+                  <label for="reg-email">Email</label>
+                  <input
+                    id="reg-email"
+                    name="email"
+                    type="email"
+                    placeholder="Input Your Email"
+                  />
+                </div>
+                <div class="input-container">
+                  <label for="reg-phone">Phone</label>
+                  <input
+                    id="reg-phone"
+                    name="phone"
+                    type="text"
+                    placeholder="Input Your Phone Number"
+                  />
+                </div>
+                <div class="input-container">
+                  <label for="reg-gender">Gender</label>
+                  <select id="reg-gender" name="gender">
+                    <option hidden selected value="">Choose</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                  </select>
+                </div>
+                <div class="input-container">
+                  <label for="reg-password">Password</label>
+                  <input
+                    id="reg-password"
+                    name="password"
+                    type="password"
+                    placeholder="Input Your Password"
+                  />
+                </div>
+                <div class="card-footer card-footer-inline">
+                  <button type="submit">Register</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="register-back">
+            <a class="btn btn-ghost" href="index.html">Back to Home</a>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-brand">
+            <img src="Stikom.png" alt="ITB STIKOM Bali" />
+          </div>
+
+          <div class="footer-columns">
+            <div class="footer-col">
+              <h4 class="footer-title">ITB STIKOM Bali Grup</h4>
+              <ul class="footer-list">
+                <li>Universitas Teknologi Bandung</li>
+                <li>Politeknik Nasional Denpasar</li>
+                <li>Politeknik Ganesha Guru</li>
+                <li>Bisma Informatika</li>
+                <li>Lembaga Pendidikan Bali Asia</li>
+                <li>SMK TI Bali Global</li>
+                <li>BPRS FAJAR SEJAHTERA</li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h4 class="footer-title">Bergabunglah bersama Kami</h4>
+              <ul class="footer-list">
+                <li>Facebook Page ITB STIKOM Bali</li>
+                <li>Twitter ITB STIKOM Bali</li>
+                <li>Channel Youtube ITB STIKOM Bali</li>
+                <li>Instagram ITB STIKOM Bali</li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <h4 id="hubungi-kami" class="footer-title">Hubungi Kami</h4>
+              <ul class="footer-list">
+                <li>Kampus Renon <br />Telp: (0361) 244445</li>
+                <li>Kampus Jimbaran <br />Telp : (0361) 8953537 / 081288778840</li>
+                <li>Kampus Abiansemal <br />Telp : 08563700803</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

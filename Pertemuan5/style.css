@@ -1,0 +1,424 @@
+html {
+  min-height: 100vh;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Figtree", sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  width: 80%;
+  display: flex;
+  flex: 1;
+}
+
+.header {
+  display: flex;
+  background-color: #ffffff;
+  width: 100%;
+  height: 100px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Bagian Content */
+.content {
+  background-color: #ffffff;
+  flex: 1;
+  padding: 22px;
+}
+
+.content-title {
+  text-align: center;
+  font-weight: 800;
+  margin: 0 0 18px;
+  line-height: 1.25;
+}
+
+.content-image {
+  display: flex;
+  justify-content: center;
+  margin: 6px 0 18px;
+}
+
+.content-image img {
+  max-width: 100%;
+  width: 520px;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid #dadfe5;
+}
+
+.content-subtitle {
+  margin: 0 0 14px;
+  font-size: 14.5pt;
+  font-weight: 700;
+  color: #001d3d;
+}
+
+.content-body p,
+.content-conclusion {
+  text-align: justify;
+  margin: 0 0 14px;
+  line-height: 1.65;
+  color: #1f2a37;
+}
+
+.content-conclusion-title {
+  margin: 18px 0 8px;
+  font-size: 12.5pt;
+  font-weight: 800;
+  color: #001d3d;
+}
+
+/* Bagian Footer */
+.footer {
+  width: 100%;
+  background-color: #003566;
+  color: #ffffff;
+  padding: 28px 0;
+}
+
+.footer-container {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+}
+
+.footer-brand {
+  background-color: rgb(255, 255, 255);
+  min-width: 220px;
+}
+
+.footer-brand img {
+  width: 220px;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-columns {
+  display: flex;
+  flex: 1;
+  gap: 28px;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-title {
+  margin: 0 0 10px;
+  font-size: 12pt;
+  font-weight: 800;
+}
+
+.footer-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-list li {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Bagian Aside */
+.aside {
+  width: 25%;
+  padding: 15px;
+}
+
+.aside-section {
+  border: 1px solid #dadfe5;
+  border-radius: 8px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.aside {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.aside-title {
+  margin: 0;
+  padding: 14px 16px;
+  font-weight: 500;
+  border-bottom: 1px solid #dadfe5;
+  background-color: #fcfdfe;
+}
+
+.aside-section-body {
+  padding: 14px 16px;
+}
+
+.aside-actions {
+  display: flex;
+}
+
+/* Table List Dan Btn */
+.simple-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10.5pt;
+}
+
+.simple-table th,
+.simple-table td {
+  border: 1px solid #dadfe5;
+  padding: 10px;
+  text-align: left;
+}
+
+.simple-table th {
+  background-color: #003566;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.simple-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 14px;
+  background-color: #003566;
+  color: #ffffff;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 11pt;
+  font-weight: 600;
+  transition: all 0.5s;
+  width: 100%;
+}
+
+.btn:hover {
+  background-color: #fdc500;
+  color: #000000;
+}
+
+.btn-ghost {
+  background-color: transparent;
+  border: 1px solid #dadfe5;
+  color: #003566;
+}
+
+.btn-ghost:hover {
+  border-color: #fdc500;
+}
+
+.register-container {
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.register-card-wrap {
+  width: 100%;
+  max-width: 420px;
+}
+
+.register-back {
+  max-width: 390px;
+  margin-top: 14px;
+}
+
+.header-container,
+.nav-container {
+  width: 80%;
+}
+
+/* Bagian Brand */
+.brand-container {
+  display: flex;
+  flex: 1;
+}
+
+.brand-logo {
+  min-width: 250px;
+}
+
+.brand-logo img {
+  width: 400px;
+  height: 100%;
+}
+
+.brand-nav {
+  display: flex;
+  flex: 1;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.brand-nav ul {
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.brand-nav li a {
+  padding: 8px 15px;
+  background-color: #003566;
+  color: #ffffff;
+  transition: all 0.5s;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.brand-nav li a:hover {
+  background-color: #fdc500;
+  color: #000000;
+}
+
+/* Bagian Nav */
+.nav {
+  display: flex;
+  width: 100%;
+  background-color: #003566;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-container ul {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-container li {
+  display: flex;
+  align-items: center;
+}
+
+.nav-container li a {
+  padding: 12px 15px;
+  color: #ffffff;
+  transition: all 0.5s;
+  text-decoration: none;
+}
+
+.nav-container li a:hover {
+  background-color: #001d3d;
+}
+
+.card {
+  border: 1px solid #dadfe5;
+  border-radius: 8px;
+}
+
+.card-header {
+  padding: 18px 20px;
+  border-bottom: 1px solid #dadfe5;
+}
+
+.card-header h3 {
+  margin: 0px;
+  font-weight: 500;
+}
+
+.card-body {
+  padding: 18px 20px;
+}
+
+.card-footer {
+  background-color: #fcfdfe;
+  padding: 18px 20px;
+  border-top: 1px solid #dadfe5;
+}
+
+.card-footer button {
+  width: 100%;
+  padding: 12px 0;
+  background-color: #003566;
+  border: 0px;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 11pt;
+  font-weight: 600;
+  transition: all 0.5s;
+}
+
+.card-footer button:hover {
+  cursor: pointer;
+  background-color: #fdc500;
+  color: #000000;
+}
+
+/* Bagian Form */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-container label {
+  font-size: 10pt;
+  font-weight: 600;
+}
+
+.input-container input,
+.input-container select {
+  background-color: #ffffff;
+  border: 1px solid #dadfe5;
+  border-radius: 4px;
+  padding: 12px;
+  transition: all 0.5s;
+}
+
+.input-container input:focus-visible {
+  outline: none;
+  border-color: #001d3d;
+}
+
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .aside {
+    width: 100%;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .footer-columns {
+    flex-direction: column;
+  }
+}
